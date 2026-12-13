@@ -1,4 +1,10 @@
-# Byte-compiled / optimized / DLL files
+.DS_Store
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class

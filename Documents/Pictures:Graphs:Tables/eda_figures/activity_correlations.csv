@@ -1,0 +1,16 @@
+regime,x,y,snapshots,spearman_rho
+All,past_sessions,past_triggers,43715,0.7790312319039727
+All,past_sessions,future_sessions,43715,0.537309940483712
+All,past_sessions,future_triggers,43715,0.46177471150261634
+0,past_sessions,past_triggers,30427,0.7995613261179488
+0,past_sessions,future_sessions,30427,0.5462049841368992
+0,past_sessions,future_triggers,30427,0.49453061465421944
+1,past_sessions,past_triggers,3282,0.7500455633512211
+1,past_sessions,future_sessions,3282,0.4200041343821904
+1,past_sessions,future_triggers,3282,0.31133477883289046
+2,past_sessions,past_triggers,4602,0.8087337040215137
+2,past_sessions,future_sessions,4602,0.482847331058269
+2,past_sessions,future_triggers,4602,0.4354646730755631
+3,past_sessions,past_triggers,5404,0.7405435245449177
+3,past_sessions,future_sessions,5404,0.5900364440551192
+3,past_sessions,future_triggers,5404,0.47511007212286377
